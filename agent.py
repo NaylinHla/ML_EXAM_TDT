@@ -314,11 +314,13 @@ class AgentRun:
 
 
 def _norm(text: str) -> str:
-    return "".join(c for c in text.lower() if c.isalnum())
+    """Små bogstaver; tegnsætning og mellemrum bliver til ét mellemrum, så ordgrænser bevares."""
+    return " ".join(re.findall(r"[a-z0-9]+", text.lower()))
 
 
 def _location_ok(claim: str, known: list[str]) -> bool:
-    """'Route 4 (walking)' matcher 'Route 4', men 'Route 1' matcher ikke 'Route 12'."""
+    """'Route 4 (walking)' matcher 'Route 4', men 'Route 1' matcher ikke 'Route 12'.
+    'Victory Road' matcher 'Victory Road 2 1F' (mellemrummet før tallet bevares)."""
     c = _norm(claim)
     for k in map(_norm, known):
         if re.match(re.escape(k) + r"(?!\d)", c) or re.match(re.escape(c) + r"(?!\d)", k):

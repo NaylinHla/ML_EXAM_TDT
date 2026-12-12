@@ -32,8 +32,8 @@ Requires Python 3.10+.
 
 ```bash
 # 1. clone and enter the repo
-git clone <repo-url>
-cd <repo-folder>
+git clone https://github.com/NaylinHla/ML_EXAM_TDT.git
+cd ML_EXAM_TDT
 
 # 2. virtual environment
 python -m venv .venv
@@ -142,11 +142,3 @@ See [`evaluation_results.md`](evaluation_results.md) for the table, and [`use_ca
   - an optional saved team, so the agent can say which of *your* Pokémon to send out;
   - damage calculations;
   - trainer and gym-leader rosters as an extra tool.
-
-## 9. Contributions
-
-Individual project.
-
-## 10. Video demonstration
-
-*(link to be added)*

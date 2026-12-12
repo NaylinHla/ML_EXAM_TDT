@@ -2,6 +2,8 @@
 
 *Machine Learning mini project, Fall 2026, LLMs & AI Agents track.*
 
+**Repository:** <https://github.com/NaylinHla/ML_EXAM_TDT>
+
 ## 1. Problem
 
 When you play **Pokémon LeafGreen** (Generation 3, GBA) and a wild Pokémon appears, you usually want quick answers to a few questions:
