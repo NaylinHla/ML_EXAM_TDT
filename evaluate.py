@@ -153,7 +153,7 @@ def _answer_lines(r: dict) -> list[str]:
         f"- **Answer:** {a.answer}",
         f"- **Notes:** {a.notes or '-'}",
         f"- **Sources:** {', '.join(a.sources) or '-'}",
-        f"- **Tool calls:** " + (", ".join(f"`{c.tool}({', '.join(f'{k}={v!r}' for k, v in c.args.items() if v is not None)})`"
+        "- **Tool calls:** " + (", ".join(f"`{c.tool}({', '.join(f'{k}={v!r}' for k, v in c.args.items() if v is not None)})`"
                                           + ("" if c.ok else " (error)") for c in r["calls"]) or "none"),
         f"- **Grounding check:** {'PASS' if r['checks']['grounded'] else 'FAIL'} - {r['grounding_note']}",
         "",
